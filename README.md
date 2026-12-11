@@ -43,3 +43,15 @@ npx --yes skills@latest add "https://arkdocs-en.tos-ap-southeast-1.volces.com/sk
 ```powershell
 codex plugin marketplace upgrade rea-seedance
 ```
+
+## 复刻爆款视频案例
+
+案例包括参考视频与 AI 成片对照、产品和人物素材准备、Codex 调用示例，以及如何用故事板检查开场鞋子数量、人和鞋盒的比例、房间光线。原文保留示例图片和故事板，视频位置目前标注为文件名。[下载《复刻爆款视频》Word 文档](docs/复刻爆款视频.docx)
+
+### 添加案例视频
+
+1. 在 GitHub 网页打开本仓库的 `README.md`，点击铅笔图标进入编辑。把视频文件拖到光标位置，等 GitHub 插入附件链接。
+2. 给每条视频加个小标题，例如「案例 1 · 参考视频」「案例 1 · AI 成片」。将 GitHub 生成的附件 URL 单独放一行，前后各留一个空行。点 **Preview** 检查播放器，再点 **Commit changes** 保存。[GitHub README 视频上传说明](https://github.blog/changelog/2021-05-13-video-uploads-now-generally-available/)
+3. GitHub 免费仓库的视频附件上限为每个 10 MB。付费仓库最高 100 MB，超过 10 MB 时也受上传者权限限制。优先使用 H.264 编码的 MP4。[GitHub 视频附件说明](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/attaching-files)
+
+需要分享较大的原画质文件时，可以通过 **Releases → Draft a new release** 将视频作为发布附件，然后在本节添加下载链接。每个发布附件须小于 2 GiB。[GitHub Releases 文件限制](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases#storage-and-bandwidth-quotas)
