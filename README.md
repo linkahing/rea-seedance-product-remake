@@ -45,26 +45,21 @@ codex plugin marketplace upgrade rea-seedance
 ```
 
 ## 复刻爆款视频案例
-参考视频1
+
+[下载《复刻爆款视频》Word 文档](docs/复刻爆款视频.docx)
+
+### 参考视频 1
+
 https://github.com/user-attachments/assets/fabc7632-3d4b-4e59-9c41-633e942895a8
 
-生成视频1
+### 生成视频 1
+
 https://github.com/user-attachments/assets/066e8ca4-a1a8-4619-a86b-9dca9ad15d22
 
-参考视频2
+### 参考视频 2
+
 https://github.com/user-attachments/assets/54b21f2a-ef41-4d46-9937-c8f5f11db053
 
-生成视频2
+### 生成视频 2
+
 https://github.com/user-attachments/assets/f5d9718f-9cdd-4449-8470-555a54b41204
-
-
-
-
-
-
-
-
-
-
-
-
