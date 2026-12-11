@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rea-seedance-product-remake",
+  "version": "0.1.0",
+  "description": "拆解商品参考视频，结合自有产品生成 Seedance 逐秒提示词和验证故事板。",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Seedance 商品视频复刻",
+        "shortDescription": "视频拆解、逐秒提示词和故事板验形"
+      }
+    }
+  }
+}
