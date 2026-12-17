@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rea-seedance-product-remake",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "拆解商品参考视频，结合自有产品生成 Seedance 逐秒提示词和验证故事板。",
   "extensions": {
     "com.openai": {
